@@ -4,7 +4,7 @@ A lightweight local password manager built with Node.js, Express, and AES-256-GC
 
 ---
 
-## 🚀 Project Overview
+##  Project Overview
 
 VaultGuard is designed as a single-user, local password vault with:
 - Master password setup and login flow
@@ -26,7 +26,7 @@ VaultGuard is designed as a single-user, local password vault with:
 
 ---
 
-## 🔧 Installation
+## Installation
 
 ```bash
 npm install
@@ -34,7 +34,7 @@ npm install
 
 ---
 
-## ▶️ Run Locally
+##  Run Locally
 
 ```bash
 npm start
